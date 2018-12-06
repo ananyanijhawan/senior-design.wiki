@@ -1,20 +1,20 @@
-Our aim is to make data more accessible through a voice-based application that derive business related insights from large multi-dimensional data sets in a conversational manner.
+Our aim is to make data more accessible through a voice-based application that derives business-related insights from large multi-dimensional data sets in a conversational manner.
 
 # Table of Contents
-1. Project Abstract
-2. Project Description
-3. User Stories and Design Diagrams
+1. [Project Abstract](https://github.com/ananyanijhawan/senior-design/wiki/1.-Project-Abstract)
+2. [Project Description](https://github.com/ananyanijhawan/senior-design/wiki/2.-Project-Description)
+3. [User Stories and Design Diagrams](https://github.com/ananyanijhawan/senior-design/wiki/3.-User-Stories-and-Design-Diagrams)
    * User Stories  
    * D0  
    * D1  
    * D2  
-4. Project Tasks and Timeline
+4. [Project Tasks and Timeline](https://github.com/ananyanijhawan/senior-design/wiki/4.-Project-Tasks-and-Timeline)
    * Task List  
    * Timeline  
    * Effort Matrix  
-5. ABET Concerns Essay
-6. Slideshow
-7. Self-Assessment Essays
-8. Professional Biographies
-9. Budget
+5. [ABET Concerns Essay](https://github.com/ananyanijhawan/senior-design/wiki/5.-ABET-Concerns-Essay)
+6. [Slideshow](https://github.com/ananyanijhawan/senior-design/wiki/6.-Slideshow)
+7. [Self-Assessment Essays](https://github.com/ananyanijhawan/senior-design/wiki/7.-Self-Assessment-Essays)
+8. [Professional Biographies](https://github.com/ananyanijhawan/senior-design/wiki/8.-Professional-Biographies)
+9. [Budget](https://github.com/ananyanijhawan/senior-design/wiki/9.-Budget)
 10. Appendix
