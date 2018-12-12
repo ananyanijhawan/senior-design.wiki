@@ -17,4 +17,4 @@ Our aim is to make data more accessible through a voice-based application that d
 7. [Self-Assessment Essays](https://github.com/ananyanijhawan/senior-design/wiki/7.-Self-Assessment-Essays)
 8. [Professional Biographies](https://github.com/ananyanijhawan/senior-design/wiki/8.-Professional-Biographies)
 9. [Budget](https://github.com/ananyanijhawan/senior-design/wiki/9.-Budget)
-10. Appendix
+10. [Appendix](https://github.com/ananyanijhawan/senior-design/wiki/10.-Appendix)
