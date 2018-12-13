@@ -4,7 +4,7 @@ Our aim is to make data more accessible through a voice-based application that d
 1. [Project Abstract](https://github.com/ananyanijhawan/senior-design/wiki/1.-Project-Abstract)
 2. [Project Description](https://github.com/ananyanijhawan/senior-design/wiki/2.-Project-Description)
 3. [User Stories and Design Diagrams](https://github.com/ananyanijhawan/senior-design/wiki/3.-User-Stories-and-Design-Diagrams)
-   * User Stories  
+   * [User Stories](https://github.com/ananyanijhawan/senior-design/wiki/3.-User-Stories-and-Design-Diagrams#user-stories)  
    * D0  
    * D1  
    * D2  
