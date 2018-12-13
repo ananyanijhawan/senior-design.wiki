@@ -7,7 +7,7 @@ Our aim is to make data more accessible through a voice-based application that d
    * [User Stories](https://github.com/ananyanijhawan/senior-design/wiki/3.-User-Stories-and-Design-Diagrams#user-stories)  
    * [D0](https://github.com/ananyanijhawan/senior-design/wiki/3.-User-Stories-and-Design-Diagrams#level-d0)  
    * [D1](https://github.com/ananyanijhawan/senior-design/wiki/3.-User-Stories-and-Design-Diagrams#level-d1)  
-   * [D2])https://github.com/ananyanijhawan/senior-design/wiki/3.-User-Stories-and-Design-Diagrams#level-d2)  
+   * [D2](https://github.com/ananyanijhawan/senior-design/wiki/3.-User-Stories-and-Design-Diagrams#level-d2)  
 4. [Project Tasks and Timeline](https://github.com/ananyanijhawan/senior-design/wiki/4.-Project-Tasks-and-Timeline)
    * Task List  
    * Timeline  
