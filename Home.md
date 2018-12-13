@@ -9,9 +9,9 @@ Our aim is to make data more accessible through a voice-based application that d
    * [D1](https://github.com/ananyanijhawan/senior-design/wiki/3.-User-Stories-and-Design-Diagrams#level-d1)  
    * [D2](https://github.com/ananyanijhawan/senior-design/wiki/3.-User-Stories-and-Design-Diagrams#level-d2)  
 4. [Project Tasks and Timeline](https://github.com/ananyanijhawan/senior-design/wiki/4.-Project-Tasks-and-Timeline)
-   * Task List  
-   * Timeline  
-   * Effort Matrix  
+   * [Task List](https://github.com/ananyanijhawan/senior-design/wiki/4.-Project-Tasks-and-Timeline#task-list)  
+   * [Timeline](https://github.com/ananyanijhawan/senior-design/wiki/4.-Project-Tasks-and-Timeline#timeline)  
+   * [Effort Matrix](https://github.com/ananyanijhawan/senior-design/wiki/4.-Project-Tasks-and-Timeline#effort-matrix)  
 5. [ABET Concerns Essay](https://github.com/ananyanijhawan/senior-design/wiki/5.-ABET-Concerns-Essay)
 6. [Slideshow](https://github.com/ananyanijhawan/senior-design/wiki/6.-Slideshow)
 7. [Self-Assessment Essays](https://github.com/ananyanijhawan/senior-design/wiki/7.-Self-Assessment-Essays)
